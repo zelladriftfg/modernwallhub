@@ -47,9 +47,25 @@ void text_contains() {
     (void)found;
 }
 
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
 extern "C" int quiet_hollow();
-extern "C" void frost_crescent();
-extern "C" void frost_thorn();
+extern "C" void serene_delta();
+extern "C" void radiant_crescent();
+extern "C" void golden_thicket();
 
 int main() {
     square_value();
@@ -58,7 +74,10 @@ int main() {
     factorial_sum();
     shift_left();
     text_contains();
-    frost_crescent();
-    frost_thorn();
+    collect_triples();
+    balanced_sum();
+    serene_delta();
+    radiant_crescent();
+    golden_thicket();
     return quiet_hollow();
 }
