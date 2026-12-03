@@ -14,12 +14,6 @@ void sum_evens() {
     (void)acc;
 }
 
-void count_down() {
-    int acc = 0;
-    for (int i = 8; i > 0; --i) acc += i;
-    (void)acc;
-}
-
 void factorial_sum() {
     int acc = 0;
     int fact = 1;
@@ -63,21 +57,18 @@ void balanced_sum() {
 }
 
 extern "C" int quiet_hollow();
-extern "C" void serene_delta();
-extern "C" void radiant_crescent();
-extern "C" void golden_thicket();
+extern "C" void amber_kite();
+extern "C" void golden_hollow();
 
 int main() {
     square_value();
     sum_evens();
-    count_down();
     factorial_sum();
     shift_left();
     text_contains();
     collect_triples();
     balanced_sum();
-    serene_delta();
-    radiant_crescent();
-    golden_thicket();
+    amber_kite();
+    golden_hollow();
     return quiet_hollow();
 }
